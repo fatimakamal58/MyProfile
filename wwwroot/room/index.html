@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f7eb">
+  <meta name="description" content="Step into Fatima Kamal’s interactive studio. Explore her work as a web application developer and her interests beyond the desk.">
+  <title>Fatima Kamal · The Studio</title>
+  <link rel="stylesheet" href="room.css">
+  <link rel="preload" href="work.webp" as="image">
+  <link rel="preload" href="read.webp?v=books2" as="image">
+  <script type="module" src="motion.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#studio">Skip to the room</a>
+  <header class="bar wrap">
+    <a class="signature" href="#top"><span class="monogram" aria-hidden="true">fk.</span>Fatima Kamal</a>
+    <nav aria-label="Main navigation">
+      <a href="#studio">Studio</a>
+      <a href="#interests">Interests</a>
+      <a class="social" href="https://www.linkedin.com/in/fatimakamal58"><b aria-hidden="true">in</b>LinkedIn</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="spread" aria-labelledby="name">
+      <div class="introduction">
+        <p class="occupation">Web Application Developer</p>
+        <h1 id="name">Fatima <em>Kamal<span>.</span></em></h1>
+        <p class="bio">When I build a web app, I start with the person who will use it.</p>
+        <div class="note">
+          <div class="bookmark" aria-hidden="true"></div>
+          <div class="work-note">
+            <h2>At my desk</h2>
+            <p>I work with C# and ASP.NET Core to build apps that are easy to use.</p>
+          </div>
+          <div class="read-note">
+            <h2>In my reading corner</h2>
+            <p>I’m curious about how people think and what helps us build a habit.</p>
+          </div>
+        </div>
+      </div>
+
+      <section class="studio" id="studio" aria-labelledby="room-question">
+        <div class="studio-heading">
+          <h2 id="room-question">Make yourself at home.</h2>
+          <p id="hint">Tap the desk or the reading corner.</p>
+        </div>
+        <div class="model">
+          <div class="stage" id="room-view" role="img" aria-label="A yellow chair faces the desk and open laptop.">
+            <img src="work.webp" alt="" width="748" height="789">
+            <img class="reading" src="read.webp?v=books2" alt="" width="748" height="789">
+            <canvas hidden aria-hidden="true"></canvas>
+          </div>
+          <fieldset class="spots" aria-describedby="hint">
+            <legend class="sr-only">Choose how to use the room</legend>
+            <label class="spot work-spot">
+              <input type="radio" name="mode" value="work" checked aria-controls="room-view">
+              <span class="pin" aria-hidden="true"></span>
+              <span class="tag">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5h14v10H5zM2.5 19h19l-2.5-3.5H5z"/></svg>Work
+              </span>
+            </label>
+            <label class="spot read-spot">
+              <input type="radio" name="mode" value="read" aria-controls="room-view">
+              <span class="pin" aria-hidden="true"></span>
+              <span class="tag">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7c-3-2-6-2.5-9-2v13c3-.5 6 0 9 2 3-2 6-2.5 9-2V5c-3-.5-6 0-9 2Zm0 0v13"/></svg>Read
+              </span>
+            </label>
+          </fieldset>
+        </div>
+      </section>
+    </section>
+
+    <section class="interests" id="interests" aria-labelledby="interests-title">
+      <h2 id="interests-title">Beyond the desk</h2>
+      <div class="subjects">
+        <article><img src="../assets/interior.webp" alt="" width="100" height="100"><div><h3>Interior design</h3><p>How light and space shape a room.</p></div></article>
+        <article><img src="../assets/psychology.webp" alt="" width="100" height="100"><div><h3>Human behavior</h3><p>Why people see things differently.</p></div></article>
+        <article><img src="../assets/motivation.webp" alt="" width="100" height="100"><div><h3>Motivation</h3><p>What keeps us going after we start.</p></div></article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
