@@ -15,7 +15,7 @@ let paint;
 
 function selectMode(value) {
   target = value === 'read' ? 1 : 0;
-  stage.setAttribute('aria-label', description[target]);
+  stage.setAttribute('aria-label', (target ? stage.dataset.readLabel : stage.dataset.workLabel) || description[target]);
   cancelAnimationFrame(frame);
   if (!paint || reduced.matches) {
     position = target;
