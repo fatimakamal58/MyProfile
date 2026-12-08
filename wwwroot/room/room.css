@@ -107,3 +107,36 @@ canvas[hidden] { display: none; }
 @media (prefers-reduced-motion: reduce) {
   .stage .reading, .studio { transition: none; }
 }
+
+/* Interests and contact */
+.subjects { gap: 1rem; }
+.subjects article {
+  display: grid;
+  align-content: start;
+  gap: 0;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  border-radius: .85rem;
+  background: #fffdf1;
+}
+.subjects img { width: 100%; aspect-ratio: 2.2; border-radius: 0; }
+.subjects article > div { padding: 1rem 1.1rem 1.2rem; }
+.subjects article + article { padding-top: 0; }
+.subjects h3 { font: 600 1.2rem/1.25 "Bricolage Grotesque", sans-serif; }
+.subjects p { margin-top: .4rem; }
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding: clamp(1.1rem, 4vw, 2rem);
+  border-radius: .85rem;
+  background: #fff1ac;
+  color: #263c30;
+}
+.contact h2 { font: 600 1.5rem/1.2 "Bricolage Grotesque", sans-serif; }
+.contact p { margin-top: .4rem; }
+.contact a { color: inherit; font-weight: 650; text-underline-offset: .22em; }
+.note p + p { margin-top: .75rem; }
