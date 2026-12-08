@@ -10,17 +10,30 @@
   <link rel="preload" href="work.webp" as="image">
   <link rel="preload" href="read.webp?v=books2" as="image">
   <script type="module" src="motion.js?v=bilingual"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&amp;display=swap">
   <style>
     .bar nav { flex-wrap: wrap; row-gap: .35rem; }
     .projects { margin-block: 1.5rem; padding: clamp(1rem, 3vw, 1.6rem); border: 1px solid var(--rule); border-radius: .85rem; background: #fffdf1; }
     .projects h2 { font: 600 1.5rem/1.2 "Bricolage Grotesque", sans-serif; }
     .projects h3 { margin-top: .7rem; font-size: 1.1rem; }
     .projects p { margin-top: .3rem; max-width: 58ch; }
-    @font-face { font-family: "Studio Arabic"; src: url("../assets/sans-ar.woff") format("woff"); font-display: swap; }
-    @font-face { font-family: "Studio Kufi"; src: url("../assets/kufi-bold.woff") format("woff"); font-weight: 700; font-display: swap; }
-    :root[lang="ar"] { font-family: "Studio Arabic", Tahoma, sans-serif; }
-    :lang(ar) h1, :lang(ar) h2, :lang(ar) h3 { font-family: "Studio Kufi", Tahoma, sans-serif; font-weight: 700; letter-spacing: normal; }
-    :lang(ar) h1 { font-size: clamp(2.8rem, 7vw, 5rem); line-height: 1.2; }
+    :root[lang="ar"] { font-family: "Tajawal", Tahoma, sans-serif; line-height: 1.7; }
+    :lang(ar) h1, :lang(ar) h2, :lang(ar) h3 {
+      font-family: "Tajawal", Tahoma, sans-serif;
+      font-weight: 700;
+      letter-spacing: normal;
+    }
+    :lang(ar) h1 {
+      font-size: clamp(2.75rem, 5.6vw, 5rem);
+      line-height: 1.14;
+      margin-block: .55rem .75rem;
+    }
+    :lang(ar) h1 em { display: inline; font: inherit; }
+    :lang(ar) .signature, :lang(ar) .occupation { letter-spacing: normal; }
+    :lang(ar) .introduction, :lang(ar) .note { text-align: start; }
+    :lang(ar) .bio, :lang(ar) .note p, :lang(ar) .subjects p { line-height: 1.75; }
+    :lang(ar) .note h2 { margin-block-end: .35rem; }
+    :lang(ar) .bar nav { column-gap: clamp(.65rem, 2vw, 1.4rem); }
     :lang(ar) .model { direction: ltr; }
     :lang(ar) .note h2 { padding-inline: 1.1rem 0; }
   </style>
@@ -49,12 +62,12 @@
           <div class="bookmark" aria-hidden="true"></div>
           <div class="work-note">
             <h2>على مكتبي</h2>
-            <p>أحب أفكّك الفكرة، وأفهم كيف كل جزء فيها بيشتغل، وبعدها أجمّعها من جديد. وأحب اللحظة البضغط فيها على زر وألقاه أخيرًا بيعمل الحاجة الكنت متخيّلاها.</p>
+            <p>أحب أبدأ بفكرة وأقسّمها لأجزاء صغيرة. أكثر لحظة أستمتع بيها لما أضغط على زر وأشوف الفكرة اشتغلت زي ما تخيّلتها.</p>
           </div>
           <div class="read-note">
             <h2>شنو البخلّي المكان مريح؟</h2>
-            <p>أحيانًا تغيير مكان كرسي يكفيني عشان أحب أقعد وأقرأ كتاب. ودي من الحاجات البحِبّها في التصميم الداخلي. تغيير صغير ممكن يغيّر إحساسنا بالمكان.</p>
-            <p>وعندي فضول أعرف عن الناس برضو. شنو البخلّينا نحس إننا في بيتنا؟ وشنو البساعدنا ناخد أول خطوة لما نحس إننا واقفين في مكاننا؟</p>
+            <p>أحيانًا كل البحتاجه عشان أقعد وأقرأ هو أغيّر مكان الكرسي. دي من الحاجات البحبّها في التصميم الداخلي. تفصيل صغير ممكن يغيّر إحساسي بالمكان.</p>
+            <p>وبحب أفهم الناس برضو. شنو البخلّينا نحس بالألفة؟ وشنو البساعدنا ناخد أول خطوة لما تكون البداية صعبة؟</p>
           </div>
         </div>
       </div>
@@ -95,7 +108,7 @@
       <h2 id="projects-title">المشاريع</h2>
       <article>
         <h3>نظام إدارة الموظفين</h3>
-        <p>تطبيق ويب أعمل على تطويره باستخدام <bdi>ASP.NET Core</bdi> لإدارة سجلات الموظفين والأقسام والمسميات الوظيفية.</p>
+        <p>أطوّر تطبيق ويب لإدارة بيانات الموظفين والأقسام والمسميات الوظيفية باستخدام <bdi>ASP.NET Core</bdi>.</p>
       </article>
     </section>
 
