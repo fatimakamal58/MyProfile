@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f7eb">
+  <meta name="description" content="استوديو فاطمة كمال التفاعلي. تعرّف على عملها في تطوير تطبيقات الويب واهتماماتها.">
+  <title>فاطمة كمال | الاستوديو</title>
+  <link rel="stylesheet" href="room.css?v=studio-layout">
+  <link rel="preload" href="work.webp" as="image">
+  <link rel="preload" href="read.webp?v=books2" as="image">
+  <script type="module" src="motion.js?v=bilingual"></script>
+  <style>
+    .bar nav { flex-wrap: wrap; row-gap: .35rem; }
+    .projects { margin-block: 1.5rem; padding: clamp(1rem, 3vw, 1.6rem); border: 1px solid var(--rule); border-radius: .85rem; background: #fffdf1; }
+    .projects h2 { font: 600 1.5rem/1.2 "Bricolage Grotesque", sans-serif; }
+    .projects h3 { margin-top: .7rem; font-size: 1.1rem; }
+    .projects p { margin-top: .3rem; max-width: 58ch; }
+    @font-face { font-family: "Studio Arabic"; src: url("../assets/sans-ar.woff") format("woff"); font-display: swap; }
+    @font-face { font-family: "Studio Kufi"; src: url("../assets/kufi-bold.woff") format("woff"); font-weight: 700; font-display: swap; }
+    :root[lang="ar"] { font-family: "Studio Arabic", Tahoma, sans-serif; }
+    :lang(ar) h1, :lang(ar) h2, :lang(ar) h3 { font-family: "Studio Kufi", Tahoma, sans-serif; font-weight: 700; letter-spacing: normal; }
+    :lang(ar) h1 { font-size: clamp(2.8rem, 7vw, 5rem); line-height: 1.2; }
+    :lang(ar) .model { direction: ltr; }
+    :lang(ar) .note h2 { padding-inline: 1.1rem 0; }
+  </style>
+</head>
+<body id="top">
+  <a class="skip" href="#studio">تخطّ إلى الغرفة</a>
+  <header class="bar wrap">
+    <a class="signature" href="#top"><span class="monogram" aria-hidden="true">fk.</span>فاطمة كمال</a>
+    <nav aria-label="التنقل الرئيسي">
+      <a href="#studio">الاستوديو</a>
+      <a href="#projects">المشاريع</a>
+      <a href="#interests">الاهتمامات</a>
+      <a href="#contact">تواصل</a>
+      <a class="social" href="https://www.linkedin.com/in/fatimakamal58"><b aria-hidden="true">in</b>لينكدإن</a>
+      <a href="./" lang="en" hreflang="en">English</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="spread" aria-labelledby="name">
+      <div class="introduction">
+        <p class="occupation">مطوّرة تطبيقات ويب</p>
+        <h1 id="name">فاطمة <em>كمال</em></h1>
+        <p class="bio">أطوّر تطبيقات ويب باستخدام <bdi>C#</bdi> و<bdi>ASP.NET Core</bdi>.</p>
+        <div class="note">
+          <div class="bookmark" aria-hidden="true"></div>
+          <div class="work-note">
+            <h2>على مكتبي</h2>
+            <p>أحب أفكّك الفكرة، وأفهم كيف كل جزء فيها بيشتغل، وبعدها أجمّعها من جديد. وأحب اللحظة البضغط فيها على زر وألقاه أخيرًا بيعمل الحاجة الكنت متخيّلاها.</p>
+          </div>
+          <div class="read-note">
+            <h2>شنو البخلّي المكان مريح؟</h2>
+            <p>أحيانًا تغيير مكان كرسي يكفيني عشان أحب أقعد وأقرأ كتاب. ودي من الحاجات البحِبّها في التصميم الداخلي. تغيير صغير ممكن يغيّر إحساسنا بالمكان.</p>
+            <p>وعندي فضول أعرف عن الناس برضو. شنو البخلّينا نحس إننا في بيتنا؟ وشنو البساعدنا ناخد أول خطوة لما نحس إننا واقفين في مكاننا؟</p>
+          </div>
+        </div>
+      </div>
+
+      <section class="studio" id="studio" aria-labelledby="room-question">
+        <div class="studio-heading">
+          <h2 id="room-question">اتفضّل في الاستوديو</h2>
+          <p id="hint">اضغط على المكتب أو ركن القراءة.</p>
+        </div>
+        <div class="model">
+          <div class="stage" id="room-view" role="img" aria-label="كرسي أصفر مقابل المكتب والحاسوب المحمول." data-work-label="كرسي أصفر مقابل المكتب والحاسوب المحمول." data-read-label="الكرسي الأصفر مقابل كتاب مفتوح بجوار النافذة.">
+            <img src="work.webp" alt="" width="748" height="789">
+            <img class="reading" src="read.webp?v=books2" alt="" width="748" height="789">
+            <canvas hidden aria-hidden="true"></canvas>
+          </div>
+          <fieldset class="spots" aria-describedby="hint">
+            <legend class="sr-only">اختار وضع الغرفة</legend>
+            <label class="spot work-spot">
+              <input type="radio" name="mode" value="work" checked aria-controls="room-view">
+              <span class="pin" aria-hidden="true"></span>
+              <span class="tag">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5h14v10H5zM2.5 19h19l-2.5-3.5H5z"/></svg>العمل
+              </span>
+            </label>
+            <label class="spot read-spot">
+              <input type="radio" name="mode" value="read" aria-controls="room-view">
+              <span class="pin" aria-hidden="true"></span>
+              <span class="tag">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7c-3-2-6-2.5-9-2v13c3-.5 6 0 9 2 3-2 6-2.5 9-2V5c-3-.5-6 0-9 2Zm0 0v13"/></svg>القراءة
+              </span>
+            </label>
+          </fieldset>
+        </div>
+      </section>
+    </section>
+
+    <section class="projects" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">المشاريع</h2>
+      <article>
+        <h3>نظام إدارة الموظفين</h3>
+        <p>تطبيق ويب أعمل على تطويره باستخدام <bdi>ASP.NET Core</bdi> لإدارة سجلات الموظفين والأقسام والمسميات الوظيفية.</p>
+      </article>
+    </section>
+
+    <section class="interests" id="interests" aria-labelledby="interests-title">
+      <h2 id="interests-title">بعيدًا عن المكتب</h2>
+      <div class="subjects">
+        <article><img src="../assets/interior.webp" alt="" width="100" height="100" loading="lazy"><div><h3>التصميم الداخلي</h3><p>كيف يغيّر الضوء وتوزيع الأثاث إحساسنا بالمكان.</p></div></article>
+        <article><img src="../assets/psychology.webp" alt="" width="100" height="100" loading="lazy"><div><h3>السلوك البشري</h3><p>ليه الناس بتشوف نفس الموقف بطرق مختلفة؟</p></div></article>
+        <article><img src="../assets/motivation.webp" alt="" width="100" height="100" loading="lazy"><div><h3>التحفيز</h3><p>شنو البساعدنا نواصل بعد حماس البداية؟</p></div></article>
+      </div>
+    </section>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div>
+        <h2 id="contact-title">خلّينا نتواصل</h2>
+        <p>عندك فكرة لمشروع ويب؟ يسعدني أسمع عنها.</p>
+      </div>
+      <a href="https://www.linkedin.com/in/fatimakamal58">تواصل عبر لينكدإن <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+</body>
+</html>
