@@ -23,12 +23,13 @@
       font-weight: 700;
       letter-spacing: normal;
     }
+    :lang(ar) .introduction { container-type: inline-size; }
     :lang(ar) h1 {
-      font-size: clamp(2.75rem, 5.6vw, 5rem);
+      font-size: min(5rem, 15cqi);
+      white-space: nowrap;
       line-height: 1.14;
       margin-block: .55rem .75rem;
     }
-    :lang(ar) h1 em { display: inline; font: inherit; }
     :lang(ar) .signature, :lang(ar) .occupation { letter-spacing: normal; }
     :lang(ar) .introduction, :lang(ar) .note { text-align: start; }
     :lang(ar) .bio, :lang(ar) .note p, :lang(ar) .subjects p { line-height: 1.75; }
@@ -56,7 +57,7 @@
     <section class="spread" aria-labelledby="name">
       <div class="introduction">
         <p class="occupation">مطوّرة تطبيقات ويب</p>
-        <h1 id="name">فاطمة <em>كمال</em></h1>
+        <h1 id="name">فاطمة كمال</h1>
         <p class="bio">أطوّر تطبيقات ويب باستخدام <bdi>C#</bdi> و<bdi>ASP.NET Core</bdi>.</p>
         <div class="note">
           <div class="bookmark" aria-hidden="true"></div>
