@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#f9f7eb">
   <meta name="description" content="Step into Fatima Kamal’s interactive studio. Explore her work as a web application developer and her interests beyond the desk.">
   <title>Fatima Kamal · The Studio</title>
-  <link rel="stylesheet" href="room.css?v=studio-fonts">
+  <link rel="stylesheet" href="room.css?v=studio-layout">
   <link rel="preload" href="work.webp" as="image">
   <link rel="preload" href="read.webp?v=books2" as="image">
   <script type="module" src="motion.js"></script>
@@ -18,6 +18,7 @@
     <nav aria-label="Main navigation">
       <a href="#studio">Studio</a>
       <a href="#interests">Interests</a>
+      <a href="#contact">Contact</a>
       <a class="social" href="https://www.linkedin.com/in/fatimakamal58"><b aria-hidden="true">in</b>LinkedIn</a>
     </nav>
   </header>
@@ -27,16 +28,17 @@
       <div class="introduction">
         <p class="occupation">Web Application Developer</p>
         <h1 id="name">Fatima <em>Kamal<span>.</span></em></h1>
-        <p class="bio">When I build a web app, I start with the person who will use it.</p>
+        <p class="bio">I build web apps with C# and ASP.NET Core.</p>
         <div class="note">
           <div class="bookmark" aria-hidden="true"></div>
           <div class="work-note">
             <h2>At my desk</h2>
-            <p>I work with C# and ASP.NET Core to build apps that are easy to use.</p>
+            <p>My favorite part is taking an idea apart, figuring out how each piece works, and putting it all together. I love that moment when I click a button and it finally does what I had in mind.</p>
           </div>
           <div class="read-note">
-            <h2>In my reading corner</h2>
-            <p>I’m curious about how people think and what helps us build a habit.</p>
+            <h2>What makes a room feel right?</h2>
+            <p>Sometimes, moving a chair is enough to make me want to sit down with a book. That’s what I love about interior design. One small change can make a room feel different.</p>
+            <p>I’m curious about people, too. What makes us feel at home? And what helps us take the first step when we feel stuck?</p>
           </div>
         </div>
       </div>
@@ -76,10 +78,17 @@
     <section class="interests" id="interests" aria-labelledby="interests-title">
       <h2 id="interests-title">Beyond the desk</h2>
       <div class="subjects">
-        <article><img src="../assets/interior.webp" alt="" width="100" height="100"><div><h3>Interior design</h3><p>How light and space shape a room.</p></div></article>
-        <article><img src="../assets/psychology.webp" alt="" width="100" height="100"><div><h3>Human behavior</h3><p>Why people see things differently.</p></div></article>
-        <article><img src="../assets/motivation.webp" alt="" width="100" height="100"><div><h3>Motivation</h3><p>What keeps us going after we start.</p></div></article>
+        <article><img src="../assets/interior.webp" alt="" width="100" height="100" loading="lazy"><div><h3>Interior design</h3><p>How light and space shape a room.</p></div></article>
+        <article><img src="../assets/psychology.webp" alt="" width="100" height="100" loading="lazy"><div><h3>Human behavior</h3><p>Why people see things differently.</p></div></article>
+        <article><img src="../assets/motivation.webp" alt="" width="100" height="100" loading="lazy"><div><h3>Motivation</h3><p>What keeps us going after we start.</p></div></article>
       </div>
+    </section>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div>
+        <h2 id="contact-title">Let’s connect</h2>
+        <p>Have a web project in mind? I’d love to hear about it.</p>
+      </div>
+      <a href="https://www.linkedin.com/in/fatimakamal58">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
     </section>
   </main>
 </body>
