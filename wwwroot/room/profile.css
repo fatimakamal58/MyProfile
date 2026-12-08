@@ -11,7 +11,7 @@ body { background-color: var(--profile-ivory); color: var(--profile-charcoal); }
 .subjects h3 a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
 .contact { background: var(--profile-yellow); color: var(--profile-charcoal); }
 .profile-page { max-width: 52rem; padding-block: clamp(2rem,7vw,5rem); }
-.profile-page h1 { margin: 0 0 1rem; font-size: clamp(2.5rem,6vw,4.5rem); line-height: 1.1; letter-spacing: -.045em; }
+.profile-page h1 { font-family: "Bricolage Grotesque", sans-serif; margin: 0 0 1rem; font-size: clamp(2.5rem,6vw,4.5rem); line-height: 1.1; letter-spacing: -.045em; }
 .profile-page .lead { max-width: 52ch; font-size: clamp(1.1rem,2.5vw,1.35rem); line-height: 1.65; margin-block-end: 1.6rem; }
 .profile-card { margin-block: 1rem; padding: 1.3rem; background: #fffdf4; border: 1px solid #e6ddbe; border-radius: .85rem; }
 .profile-card h2 { font-size: 1.25rem; margin-block-end: .4rem; }
@@ -23,3 +23,5 @@ html[lang="ar"] { font-family: "Tajawal", Tahoma, sans-serif; }
   .site-header { flex-wrap: wrap; gap: .6rem; }
   .site-header nav { width: 100%; }
 }
+
+.site-header a:focus-visible, .profile-page a:focus-visible, .room-link:focus-visible { outline: 2px solid currentColor; outline-offset: .2rem; }
