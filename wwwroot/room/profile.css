@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap");
+
+:root { --profile-ivory: #faf8f0; --profile-charcoal: #393630; --profile-yellow: #f7e37a; }
+body { background-color: var(--profile-ivory); color: var(--profile-charcoal); }
+.site-header nav { flex-wrap: wrap; row-gap: .4rem; }
+.site-header .signature img { flex: none; border-radius: .55rem; }
+.site-header [aria-current="page"] { text-decoration: underline; text-underline-offset: .3em; }
+.home-name { margin-block: .8rem; }
+.home-name img { display: block; width: 100%; max-width: 28rem; height: auto; }
+.room-link { display: inline-block; margin-block-start: .8rem; color: var(--profile-yellow); text-decoration: underline; text-underline-offset: .2em; font-weight: 700; }
+.subjects h3 a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
+.contact { background: var(--profile-yellow); color: var(--profile-charcoal); }
+.profile-page { max-width: 52rem; padding-block: clamp(2rem,7vw,5rem); }
+.profile-page h1 { margin: 0 0 1rem; font-size: clamp(2.5rem,6vw,4.5rem); line-height: 1.1; letter-spacing: -.045em; }
+.profile-page .lead { max-width: 52ch; font-size: clamp(1.1rem,2.5vw,1.35rem); line-height: 1.65; margin-block-end: 1.6rem; }
+.profile-card { margin-block: 1rem; padding: 1.3rem; background: #fffdf4; border: 1px solid #e6ddbe; border-radius: .85rem; }
+.profile-card h2 { font-size: 1.25rem; margin-block-end: .4rem; }
+.profile-card a { color: inherit; text-underline-offset: .2em; }
+.topic-image { display: block; width: 100%; max-height: 26rem; aspect-ratio: 2; object-fit: cover; border-radius: .85rem; margin-block: 1.5rem; }
+html[lang="ar"] { font-family: "Tajawal", Tahoma, sans-serif; }
+.profile-page:lang(ar) h1, .profile-page:lang(ar) h2 { font-family: "Tajawal", Tahoma, sans-serif; letter-spacing: normal; }
+@media (max-width: 42rem) {
+  .site-header { flex-wrap: wrap; gap: .6rem; }
+  .site-header nav { width: 100%; }
+}

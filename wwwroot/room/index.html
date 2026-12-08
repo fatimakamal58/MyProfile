@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f9f7eb">
-  <meta name="description" content="Step into Fatima Kamal’s interactive studio. Explore her work as a web application developer and her interests beyond the desk.">
+  <meta name="description" content="Fatima Kamal’s personal site for projects, writing, and interests.">
   <title>Fatima Kamal · The Studio</title>
   <link rel="stylesheet" href="room.css?v=studio-layout">
+  <link rel="icon" href="../assets/monogram-yellow.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="profile.css">
   <link rel="preload" href="work.webp" as="image">
   <link rel="preload" href="read.webp?v=books2" as="image">
   <script type="module" src="motion.js?v=bilingual"></script>
@@ -20,14 +22,14 @@
 </head>
 <body id="top">
   <a class="skip" href="#studio">Skip to the room</a>
-  <header class="bar wrap">
-    <a class="signature" href="#top"><span class="monogram" aria-hidden="true">fk.</span>Fatima Kamal</a>
+  <header class="bar wrap site-header">
+    <a class="signature" href="./"><img src="../assets/monogram-yellow.svg" width="42" height="42" alt="">Fatima Kamal</a>
     <nav aria-label="Main navigation">
-      <a href="#studio">Studio</a>
-      <a href="#projects">Projects</a>
-      <a href="#interests">Interests</a>
-      <a href="#contact">Contact</a>
-      <a class="social" href="https://www.linkedin.com/in/fatimakamal58"><b aria-hidden="true">in</b>LinkedIn</a>
+      <a href="./" aria-current="page">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="cv.html">CV</a>
+      <a href="blog.html">Blog</a>
+      <a href="./#interests">Interests</a>
       <a href="ar.html" lang="ar" hreflang="ar">العربية</a>
     </nav>
   </header>
@@ -35,19 +37,20 @@
   <main class="wrap">
     <section class="spread" aria-labelledby="name">
       <div class="introduction">
-        <p class="occupation">Web Application Developer</p>
-        <h1 id="name">Fatima <em>Kamal</em></h1>
-        <p class="bio">I build web apps with C# and ASP.NET Core.</p>
+        <h1 id="name" class="home-name"><img src="../assets/wordmark-transparent.svg" width="1000" height="370" alt="Fatima Kamal"></h1>
+        <p class="bio">I like trying out ideas, noticing the details in spaces, and understanding people better.</p>
         <div class="note">
           <div class="bookmark" aria-hidden="true"></div>
           <div class="work-note">
             <h2>At my desk</h2>
             <p>My favorite part is taking an idea apart, figuring out how each piece works, and putting it all together. I love that moment when I click a button and it finally does what I had in mind.</p>
+            <a class="room-link" href="projects.html">Explore my projects</a>
           </div>
           <div class="read-note">
             <h2>What makes a room feel right?</h2>
             <p>Sometimes, moving a chair is enough to make me want to sit down with a book. That’s what I love about interior design. One small change can make a room feel different.</p>
             <p>I’m curious about people, too. What makes us feel at home? And what helps us take the first step when we feel stuck?</p>
+            <a class="room-link" href="blog.html">Read the blog</a>
           </div>
         </div>
       </div>
@@ -84,20 +87,12 @@
       </section>
     </section>
 
-    <section class="projects" id="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title">Projects</h2>
-      <article>
-        <h3>Employee Management System</h3>
-        <p>A web app I’m building with ASP.NET Core to manage employee records, departments, and job titles.</p>
-      </article>
-    </section>
-
     <section class="interests" id="interests" aria-labelledby="interests-title">
       <h2 id="interests-title">Beyond the desk</h2>
       <div class="subjects">
-        <article><img src="../assets/interior.webp" alt="" width="100" height="100" loading="lazy"><div><h3>Interior design</h3><p>How light and space shape a room.</p></div></article>
-        <article><img src="../assets/psychology.webp" alt="" width="100" height="100" loading="lazy"><div><h3>Human behavior</h3><p>Why people see things differently.</p></div></article>
-        <article><img src="../assets/motivation.webp" alt="" width="100" height="100" loading="lazy"><div><h3>Motivation</h3><p>What keeps us going after we start.</p></div></article>
+        <article><img src="../assets/interior.webp" alt="" width="100" height="100" loading="lazy"><div><h3><a href="at-home.html">At Home</a></h3><p>How light and space shape a room.</p></div></article>
+        <article><img src="../assets/psychology.webp" alt="" width="100" height="100" loading="lazy"><div><h3><a href="how-we-think.html">How We Think</a></h3><p>Why people see things differently.</p></div></article>
+        <article><img src="../assets/motivation.webp" alt="" width="100" height="100" loading="lazy"><div><h3><a href="what-keeps-us-going.html">What Keeps Us Going</a></h3><p>What keeps us going after we start.</p></div></article>
       </div>
     </section>
     <section class="contact" id="contact" aria-labelledby="contact-title">

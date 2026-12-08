@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f9f7eb">
-  <meta name="description" content="استوديو فاطمة كمال التفاعلي. تعرّف على عملها في تطوير تطبيقات الويب واهتماماتها.">
+  <meta name="description" content="الموقع الشخصي لفاطمة كمال. مشاريعي وكتاباتي واهتماماتي.">
   <title>فاطمة كمال | الاستوديو</title>
   <link rel="stylesheet" href="room.css?v=studio-layout">
+  <link rel="icon" href="../assets/monogram-yellow.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="profile.css">
   <link rel="preload" href="work.webp" as="image">
   <link rel="preload" href="read.webp?v=books2" as="image">
   <script type="module" src="motion.js?v=bilingual"></script>
@@ -42,14 +44,14 @@
 </head>
 <body id="top">
   <a class="skip" href="#studio">تخطّ إلى الغرفة</a>
-  <header class="bar wrap">
-    <a class="signature" href="#top"><span class="monogram" aria-hidden="true">fk.</span>فاطمة كمال</a>
+  <header class="bar wrap site-header">
+    <a class="signature" href="ar.html"><img src="../assets/monogram-yellow.svg" width="42" height="42" alt="">فاطمة كمال</a>
     <nav aria-label="التنقل الرئيسي">
-      <a href="#studio">الاستوديو</a>
-      <a href="#projects">المشاريع</a>
-      <a href="#interests">الاهتمامات</a>
-      <a href="#contact">تواصل</a>
-      <a class="social" href="https://www.linkedin.com/in/fatimakamal58"><b aria-hidden="true">in</b>لينكدإن</a>
+      <a href="ar.html" aria-current="page">الرئيسية</a>
+      <a href="projects-ar.html">المشاريع</a>
+      <a href="cv-ar.html">السيرة الذاتية</a>
+      <a href="blog-ar.html">المدونة</a>
+      <a href="ar.html#interests">اهتماماتي</a>
       <a href="./" lang="en" hreflang="en">English</a>
     </nav>
   </header>
@@ -57,19 +59,20 @@
   <main class="wrap">
     <section class="spread" aria-labelledby="name">
       <div class="introduction">
-        <p class="occupation">مطوّرة تطبيقات ويب</p>
-        <h1 id="name">فاطمة كمال</h1>
-        <p class="bio">أطوّر تطبيقات ويب باستخدام <bdi>C#</bdi> و<bdi>ASP.NET Core</bdi>.</p>
+        <h1 id="name" class="home-name"><img src="../assets/wordmark-transparent.svg" width="1000" height="370" alt="فاطمة كمال"></h1>
+        <p class="bio">أحب أجرّب الأفكار، وألاحظ التفاصيل في الأماكن، وأفهم الناس أكتر.</p>
         <div class="note">
           <div class="bookmark" aria-hidden="true"></div>
           <div class="work-note">
             <h2>على مكتبي</h2>
             <p>أحب أبدأ بفكرة وأقسّمها لأجزاء صغيرة. أكثر لحظة أستمتع بيها لما أضغط على زر وأشوف الفكرة اشتغلت زي ما تخيّلتها.</p>
+            <a class="room-link" href="projects-ar.html">شوفي مشاريعي</a>
           </div>
           <div class="read-note">
             <h2>شنو البخلّي المكان مريح؟</h2>
             <p>أحيانًا كل البحتاجه عشان أقعد وأقرأ هو أغيّر مكان الكرسي. دي من الحاجات البحبّها في التصميم الداخلي. تفصيل صغير ممكن يغيّر إحساسي بالمكان.</p>
             <p>وبحب أفهم الناس برضو. شنو البخلّينا نحس بالألفة؟ وشنو البساعدنا ناخد أول خطوة لما تكون البداية صعبة؟</p>
+            <a class="room-link" href="blog-ar.html">اقرأ المدونة</a>
           </div>
         </div>
       </div>
@@ -106,20 +109,12 @@
       </section>
     </section>
 
-    <section class="projects" id="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title">المشاريع</h2>
-      <article>
-        <h3>نظام إدارة الموظفين</h3>
-        <p>أطوّر تطبيق ويب لإدارة بيانات الموظفين والأقسام والمسميات الوظيفية باستخدام <bdi>ASP.NET Core</bdi>.</p>
-      </article>
-    </section>
-
     <section class="interests" id="interests" aria-labelledby="interests-title">
       <h2 id="interests-title">بعيدًا عن المكتب</h2>
       <div class="subjects">
-        <article><img src="../assets/interior.webp" alt="" width="100" height="100" loading="lazy"><div><h3>التصميم الداخلي</h3><p>كيف يغيّر الضوء وتوزيع الأثاث إحساسنا بالمكان.</p></div></article>
-        <article><img src="../assets/psychology.webp" alt="" width="100" height="100" loading="lazy"><div><h3>السلوك البشري</h3><p>ليه الناس بتشوف نفس الموقف بطرق مختلفة؟</p></div></article>
-        <article><img src="../assets/motivation.webp" alt="" width="100" height="100" loading="lazy"><div><h3>التحفيز</h3><p>شنو البساعدنا نواصل بعد حماس البداية؟</p></div></article>
+        <article><img src="../assets/interior.webp" alt="" width="100" height="100" loading="lazy"><div><h3><a href="at-home-ar.html">مساحات بتلهمني</a></h3><p>كيف يغيّر الضوء وتوزيع الأثاث إحساسنا بالمكان.</p></div></article>
+        <article><img src="../assets/psychology.webp" alt="" width="100" height="100" loading="lazy"><div><h3><a href="how-we-think-ar.html">النفس البشرية</a></h3><p>ليه الناس بتشوف نفس الموقف بطرق مختلفة؟</p></div></article>
+        <article><img src="../assets/motivation.webp" alt="" width="100" height="100" loading="lazy"><div><h3><a href="what-keeps-us-going-ar.html">التحفيز والعادات</a></h3><p>شنو البساعدنا نواصل بعد حماس البداية؟</p></div></article>
       </div>
     </section>
     <section class="contact" id="contact" aria-labelledby="contact-title">
